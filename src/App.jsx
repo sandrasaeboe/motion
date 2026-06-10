@@ -110,7 +110,7 @@ export default function App() {
           <button className="nav-config-btn" data-hover onClick={()=>setCfgOpen(!cfgOpen)} style={{ fontFamily:'DM Mono,monospace', fontSize:11, letterSpacing:'0.12em', textTransform:'uppercase', padding:'6px 14px', borderRadius:6, border:`1px solid ${cfgOpen?'rgba(255, 255, 255, 0.45)':'rgba(255, 255, 255, 0.37)'}`, color:cfgOpen?'#fff':'rgba(255, 255, 255, 0.45)', background:cfgOpen?'rgba(255,255,255,0.06)':'transparent', transition:'all .2s' }}>
             Config
           </button>
-          <a href="https://your-portfolio.vercel.app" style={{ fontFamily:'DM Mono,monospace', fontSize:11, letterSpacing:'0.12em', textTransform:'uppercase', padding:'6px 14px', borderRadius:6, border:'1px solid rgba(255,255,255,0.08)', color:'rgba(255,255,255,0.3)', transition:'all .2s' }}
+          <a href="https://portfolio-sandrasaeboe.vercel.app" style={{ fontFamily:'DM Mono,monospace', fontSize:11, letterSpacing:'0.12em', textTransform:'uppercase', padding:'6px 14px', borderRadius:6, border:'1px solid rgba(255,255,255,0.08)', color:'rgba(255,255,255,0.3)', transition:'all .2s' }}
             onMouseEnter={e=>{e.currentTarget.style.color='rgb(255, 255, 255)';e.currentTarget.style.borderColor='rgba(255, 255, 255, 0.34)'}}
             onMouseLeave={e=>{e.currentTarget.style.color='rgba(255, 255, 255, 0.72)';e.currentTarget.style.borderColor='rgba(255, 255, 255, 0.24)'}}>
             Portfolio
